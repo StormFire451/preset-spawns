@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="presetspawns"
+version="${version}"
+displayName="Preset Spawns"
+description='''Admins save preset spawn points. Each new player is put at a free one, gets their respawn set there, and can partner up with another player to share a spawn.'''
+# Required on the server. Optional on clients: only needed for the partner picker GUI (partnerMode = "GUI").
+displayTest="IGNORE_SERVER_VERSION"
+
+[[dependencies.presetspawns]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.presetspawns]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"
